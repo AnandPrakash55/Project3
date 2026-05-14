@@ -1,0 +1,15 @@
+C:\Users\Anand Prakash\Desktop\Project3\EMS.Application\bin\Debug\net8.0\EMS.Application.deps.json
+C:\Users\Anand Prakash\Desktop\Project3\EMS.Application\bin\Debug\net8.0\EMS.Application.dll
+C:\Users\Anand Prakash\Desktop\Project3\EMS.Application\bin\Debug\net8.0\EMS.Application.pdb
+C:\Users\Anand Prakash\Desktop\Project3\EMS.Application\bin\Debug\net8.0\EMS.DAL.dll
+C:\Users\Anand Prakash\Desktop\Project3\EMS.Application\bin\Debug\net8.0\EMS.DAL.pdb
+C:\Users\Anand Prakash\Desktop\Project3\EMS.Application\obj\Debug\net8.0\EMS.Application.csproj.AssemblyReference.cache
+C:\Users\Anand Prakash\Desktop\Project3\EMS.Application\obj\Debug\net8.0\EMS.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Anand Prakash\Desktop\Project3\EMS.Application\obj\Debug\net8.0\EMS.Application.AssemblyInfoInputs.cache
+C:\Users\Anand Prakash\Desktop\Project3\EMS.Application\obj\Debug\net8.0\EMS.Application.AssemblyInfo.cs
+C:\Users\Anand Prakash\Desktop\Project3\EMS.Application\obj\Debug\net8.0\EMS.Application.csproj.CoreCompileInputs.cache
+C:\Users\Anand Prakash\Desktop\Project3\EMS.Application\obj\Debug\net8.0\EMS.Appl.49CE4691.Up2Date
+C:\Users\Anand Prakash\Desktop\Project3\EMS.Application\obj\Debug\net8.0\EMS.Application.dll
+C:\Users\Anand Prakash\Desktop\Project3\EMS.Application\obj\Debug\net8.0\refint\EMS.Application.dll
+C:\Users\Anand Prakash\Desktop\Project3\EMS.Application\obj\Debug\net8.0\EMS.Application.pdb
+C:\Users\Anand Prakash\Desktop\Project3\EMS.Application\obj\Debug\net8.0\ref\EMS.Application.dll

@@ -1,0 +1,9 @@
+<Project>
+  <PropertyGroup>
+    <!-- Allows running net8.0 test/host apps on machines where only a newer runtime (e.g. .NET 10) is installed. -->
+    <RollForward>LatestMajor</RollForward>
+    <EnableNETAnalyzers>true</EnableNETAnalyzers>
+    <AnalysisLevel>latest</AnalysisLevel>
+    <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+  </PropertyGroup>
+</Project>
